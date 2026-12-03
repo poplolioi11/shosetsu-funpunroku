@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "諸說紛紛錄（RB00003348） / Shosetsu funpun roku: Transcription Dataset",
+  "title": "諸說紛紛錄(京都大學 RB00003348,寫本)轉錄 / Shosetsu funpun roku: Transcription",
   "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
   "version": "0.1.0",
   "authors": [
@@ -17,7 +17,14 @@
   "repository-code": "https://github.com/poplolioi11/shosetsu-funpunroku",
   "abstract": "Shosetsu funpun roku is a medical manuscript held in the Fujikawa Collection at Kyoto University (RB00003348), catalogued under the author 羽元胤. It opens with a discussion of shortness of breath and fullness after childbirth and includes accounts of symptoms, cases, and prescriptions in Literary Chinese and Japanese. Marginal writing, red markings, and a loose handwritten slip offer evidence of how medical writers in early modern Japan organized observations, treatments, and their reported outcomes. The dataset maps to 24 official images, including 18 images bearing the main text, and provides JSON, TXT, TEI, and an item-level review ledger. The right page photographed in both images 22 and 23 is transcribed once. The ink mark newly visible at the lower left of image 23 retains its location. The AI-reviewed edition records 886 unresolved comparison items in the primary review. Full human collation is outstanding.",
   "keywords": [
+    "醫學史",
+    "History of Medicine",
     "日本醫學史",
+    "History of Japanese Medicine",
+    "產科史",
+    "History of Obstetrics",
+    "歷史病例",
+    "Historical Case Records",
     "古籍寫本",
     "產後病症",
     "醫案",
@@ -32,7 +39,17 @@
     "prescriptions",
     "manuscript transcription",
     "Literary Chinese and Japanese",
-    "TEI"
+    "TEI",
+    "醫學寫本",
+    "Medical prescriptions",
+    "孕產婦健康",
+    "Maternal health",
+    "醫療紀錄",
+    "Medical records",
+    "藥學",
+    "Pharmacy",
+    "產科",
+    "Obstetrics"
   ],
   "doi": "10.5281/zenodo.24544719",
   "identifiers": [
