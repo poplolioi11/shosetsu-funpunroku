@@ -1,7 +1,7 @@
-# 權利與再利用
+# Rights · 權利
 
-《諸說紛紛錄》為京都大學附屬圖書館富士川文庫所藏。館方公告原資料保護期已滿，館藏影像依所藏署名等條件供重用。請沿圖像連結取用書影。 [館目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003348) · [館方重用條款](https://rmda.kulib.kyoto-u.ac.jp/reuse)
+底本由京都大學附屬圖書館富士川文庫提供。京都大學的數位化政策確認收錄的原件已過著作權保護期。館方影像的再利用依館方條件。本封存公開文字轉錄和說明，曲宸宇新增可受保護的說明與編排採 CC BY 4.0。
 
-曲宸宇新增且可受著作權保護的說明及整理編排採 Creative Commons Attribution 4.0 International。 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+The supporting transcription and editorial documentation are released as text. Kyoto University Library's policy governs reuse of the catalogue images. CC BY 4.0 applies to the new editorial content where copyright subsists.
 
-The manuscript is held in the Fujikawa Collection at Kyoto University Main Library. Consult the library links above for the manuscript and its image reuse terms. CC BY 4.0 covers only the new copyrightable editorial material and arrangement contributed by Chen-Yu Chu.
+[館方書目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003348) · [館方再利用條件](https://rmda.kulib.kyoto-u.ac.jp/reuse) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

@@ -1,1 +1,55 @@
-{"checks":{"applied_correction_count":14,"fixed_local_iiif_manifest_and_page_images":"passed","historical_text_preservation":"passed","review_unique_items":2616,"review_unresolved_items":886,"tei_relax_ng_p5_4_12_0":"passed","tei_roundtrip":"passed","txt_roundtrip":"passed"},"dataset_id":"kyoto-rb00003348","files":{"document.json":{"bytes":225929,"sha256":"e14ebde5c651536165562a9dcfb1ec3b1484dd907f8d34077a6ff67008c1778f"},"review.json":{"bytes":1930796,"sha256":"b4dda6747369c8d7c0460ad18a945d147a6adedc2f5c4e8c2b44583fe0f9a7bd"},"tei.sidecar.json":{"bytes":40321,"sha256":"c40be7ecc89402cd45adce0d53f8d56fa5cb1158f21e01852f395ff87c9c8ccb"},"text.sidecar.json":{"bytes":42519,"sha256":"236634a80a8a95ed486e1b3912f4da18a344e43e2e863acd2cd0d83f7cd7d448"},"text.tei.xml":{"bytes":71312,"sha256":"00cfcc311b2f7b2d8deed50c2c55a94b88441534bc9599fe672a5baf6c35d1d6"},"text.txt":{"bytes":48374,"sha256":"5d0bf311a5c6f3ea8aefb32a53d91bad67cf3fd07396707160c994d703e8f075"}},"quality_status":"ai-targeted-image-reviewed","source_manifest_sha256":"65b51155b5d301da618f77a8974b9727e955379a861edbdc2ee2482e15c83cc6","version":"0.1.0"}
+{
+  "schema": "antique-public-release-manifest/1",
+  "dataset_id": "KYOTO-RB00003348",
+  "version": "0.2.0",
+  "status": "all-canvas-image-adjudicated",
+  "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00003348",
+  "version_doi": "10.5281/zenodo.24812642",
+  "concept_doi": "10.5281/zenodo.24544718",
+  "files": {
+    "CITATION.cff": {
+      "sha256": "e67b0bc1e259722cd3dffd2417dbc72d9fba6854b203b713a65bf12950cf5804",
+      "bytes": 2038
+    },
+    "LICENSE.md": {
+      "sha256": "ef25635229b07a37441febb93ca1e13c73f548bbe155ee9941a823002e457aff",
+      "bytes": 721
+    },
+    "METHODS.md": {
+      "sha256": "dd298382bd66a66ec34e6bfb8a0bdc51cc1d183c6f52612ddc0308addfb24c5c",
+      "bytes": 1343
+    },
+    "NOTES.md": {
+      "sha256": "05c68e24e362eca0d2ef7721c45c39a887ede21b8dcc5e4e80fb172e7eefe02d",
+      "bytes": 1492
+    },
+    "README.md": {
+      "sha256": "669d41a2ca164ced395af377626547e8ed6bd92dd72626782ae277e90abe703e",
+      "bytes": 1644
+    },
+    "RIGHTS.md": {
+      "sha256": "ef25635229b07a37441febb93ca1e13c73f548bbe155ee9941a823002e457aff",
+      "bytes": 721
+    },
+    "data/document.json": {
+      "sha256": "d512088e8ddf7fc7fb019e6e9f2eea0662b6f19d1adac1fd45279a96583eeae2",
+      "bytes": 619300
+    },
+    "data/source-annotations.tsv": {
+      "sha256": "ffd093e9e467dcf286db6fc65dcaff9d2306c2fe64db61a7fff37026312d1402",
+      "bytes": 7275
+    },
+    "data/text-reading.txt": {
+      "sha256": "c4303b862acdc69e9423037b5cfa005210c889464c4e62fc7d630f30eeea32c1",
+      "bytes": 46065
+    },
+    "data/text.tei.xml": {
+      "sha256": "f256f2e2211f79b64952b0147455845ac65d25327b97ea2f8d5c4d6245c7211f",
+      "bytes": 96911
+    },
+    "data/text.txt": {
+      "sha256": "bba7c4cd6518bbd72ea340492e66d9a3246aeb1dc554c599001a83191a1d6ca8",
+      "bytes": 47052
+    }
+  }
+}

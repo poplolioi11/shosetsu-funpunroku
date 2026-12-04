@@ -1,9 +1,5 @@
 {
-  "cff-version": "1.2.0",
-  "type": "dataset",
-  "title": "諸說紛紛錄(京都大學 RB00003348,寫本)轉錄 / Shosetsu funpun roku: Transcription",
-  "message": "If you use this dataset, cite its fixed version and identify the source manuscript.",
-  "version": "0.1.0",
+  "abstract": "Shosetsu funpun roku is held by the Fujikawa Collection of Kyoto University Library (RB00003348). This Japanese manuscript gathers differing medical views and terminology. Distinct headings and small annotations document the selection and circulation of medical writing. This AI-assisted edition covers all 24 source images with 605 linked units in reading and column TXT, JSON and TEI P5. Uncertain readings are marked. It has not undergone expert review.",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,51 +8,49 @@
       "website": "https://github.com/poplolioi11"
     }
   ],
-  "date-released": "2026-11-26",
-  "url": "https://github.com/poplolioi11/shosetsu-funpunroku/releases/tag/v0.1.0",
-  "repository-code": "https://github.com/poplolioi11/shosetsu-funpunroku",
-  "abstract": "Shosetsu funpun roku is a medical manuscript held in the Fujikawa Collection at Kyoto University (RB00003348), catalogued under the author 羽元胤. It opens with a discussion of shortness of breath and fullness after childbirth and includes accounts of symptoms, cases, and prescriptions in Literary Chinese and Japanese. Marginal writing, red markings, and a loose handwritten slip offer evidence of how medical writers in early modern Japan organized observations, treatments, and their reported outcomes. The dataset maps to 24 official images, including 18 images bearing the main text, and provides JSON, TXT, TEI, and an item-level review ledger. The right page photographed in both images 22 and 23 is transcribed once. The ink mark newly visible at the lower left of image 23 retains its location. The AI-reviewed edition records 886 unresolved comparison items in the primary review. Full human collation is outstanding.",
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812642",
   "keywords": [
     "醫學史",
     "History of Medicine",
     "日本醫學史",
     "History of Japanese Medicine",
-    "產科史",
-    "History of Obstetrics",
-    "歷史病例",
-    "Historical Case Records",
-    "古籍寫本",
-    "產後病症",
-    "醫案",
-    "和漢混寫",
-    "醫方",
-    "富士川文庫",
-    "Japan",
-    "Japanese medical history",
-    "postpartum illness",
-    "medical case records",
-    "medical manuscripts",
-    "prescriptions",
-    "manuscript transcription",
-    "Literary Chinese and Japanese",
-    "TEI",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "日本醫學",
+    "Japanese Medicine",
     "醫學寫本",
-    "Medical prescriptions",
-    "孕產婦健康",
-    "Maternal health",
-    "醫療紀錄",
-    "Medical records",
-    "藥學",
-    "Pharmacy",
-    "產科",
-    "Obstetrics"
+    "Medical Manuscripts",
+    "醫學思想史",
+    "History of Medical Thought",
+    "醫學術語",
+    "Medical Terminology",
+    "古籍旁註",
+    "Manuscript Annotations",
+    "諸說紛紛錄",
+    "Shosetsu funpun roku",
+    "RB00003348"
   ],
-  "doi": "10.5281/zenodo.24544719",
-  "identifiers": [
+  "message": "請引用作品版本並附原圖位置。 Cite the edition and source canvas.",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24544718",
-      "description": "Zenodo series DOI for all versions"
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "doi": "10.5281/zenodo.24544719",
+      "title": "諸說紛紛錄（RB00003348） / Shosetsu funpun roku: Transcription Dataset",
+      "type": "data",
+      "version": "0.1.0"
     }
-  ]
+  ],
+  "repository-code": "https://github.com/poplolioi11/shosetsu-funpunroku",
+  "title": "諸說紛紛錄(京都大學 RB00003348,寫本)轉錄 / Shosetsu funpun roku: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812642",
+  "version": "0.2.0"
 }
