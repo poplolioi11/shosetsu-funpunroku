@@ -1,0 +1,242 @@
+{
+  "title": "諸說紛紛錄",
+  "series": "10.5281/zenodo.24544718",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812642",
+  "source_zip_sha256": "bcdeee0725f14be92aef81dadcbab721ceba7e242aa6866a45d2733e17b95a12",
+  "source_document_sha256": "d512088e8ddf7fc7fb019e6e9f2eea0662b6f19d1adac1fd45279a96583eeae2",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c001",
+      "position": {
+        "old": [
+          10,
+          11
+        ],
+        "new": [
+          10,
+          11
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "大",
+      "after": "犬",
+      "alternative": null,
+      "evidence": "大形右上另有一點，位置與同欄先ツ下的犬點相合。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c001",
+      "position": {
+        "old": [
+          11,
+          12
+        ],
+        "new": [
+          11,
+          12
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "黄",
+      "after": "甚",
+      "alternative": null,
+      "evidence": "犬下字上部密橫，下部兩斜筆收入底框，合甚。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c001",
+      "position": {
+        "old": [
+          15,
+          16
+        ],
+        "new": [
+          15,
+          16
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "好",
+      "after": "苦",
+      "alternative": null,
+      "evidence": "ヲ下字艸頭，下接十與口，未見女、子並列。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C004",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c004",
+      "position": {
+        "old": [
+          22,
+          23
+        ],
+        "new": [
+          22,
+          23
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "咽",
+      "after": "内",
+      "alternative": null,
+      "evidence": "カシ下見冂內人形，無另列口旁，依圖保留内形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C005",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c026",
+      "position": {
+        "old": [
+          42,
+          43
+        ],
+        "new": [
+          42,
+          43
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "比",
+      "after": "此",
+      "alternative": null,
+      "evidence": "末モ上左件有中豎、短橫及左下直筆，右件匕形，合此。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C006",
+      "source_image_sha256": "817be64531fe00aace249c5a63193bff8bb3a94457ede751d76b07a5fa0c3250",
+      "page": 16,
+      "unit": "p016-c030",
+      "position": {
+        "old": [
+          19,
+          20
+        ],
+        "new": [
+          19,
+          20
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "麝",
+      "after": "射",
+      "alternative": null,
+      "evidence": "朱與香間只有並列的身、寸，頂部無鹿頭，按圖讀射。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C007",
+      "source_image_sha256": "817be64531fe00aace249c5a63193bff8bb3a94457ede751d76b07a5fa0c3250",
+      "page": 16,
+      "unit": "p016-c023",
+      "position": {
+        "old": [
+          16,
+          16
+        ],
+        "new": [
+          16,
+          17
+        ]
+      },
+      "decision": "採用",
+      "kind": "補漏",
+      "before": "",
+      "after": "也",
+      "alternative": null,
+      "evidence": "洗下短折與屈間另有斜橫、內豎和兜底弧，與左鄰欄末也相合。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C008",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c002",
+      "position": {
+        "old": [
+          25,
+          26
+        ],
+        "new": [
+          25,
+          25
+        ]
+      },
+      "decision": "採用",
+      "kind": "刪衍",
+      "before": "一",
+      "after": "",
+      "alternative": null,
+      "evidence": "第二灸和日間只有上短下長兩橫，合二，無第三橫可另錄一。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C009",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c022",
+      "position": null,
+      "decision": "採用",
+      "kind": "讀序調整",
+      "before": [
+        "p007-c020",
+        "p007-c022",
+        "p007-c024"
+      ],
+      "after": [
+        "p007-c026",
+        "p007-c022",
+        "p007-c027"
+      ],
+      "alternative": null,
+      "evidence": "左頁自右往左，禁忌同一欄的橫座標為709，介於第26欄的750和第27欄的663。以兩側正文及禁忌標題核對。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C010",
+      "source_image_sha256": "4ad380e6838b792249a60d9332c2de5350153bf5526e2664b00b384124704bcc",
+      "page": 7,
+      "unit": "p007-c007",
+      "position": null,
+      "decision": "採用",
+      "kind": "讀序調整",
+      "before": [
+        "p007-c006",
+        "p007-c007",
+        "p007-c008"
+      ],
+      "after": [
+        "p007-c030",
+        "p007-c007",
+        "p007-c043"
+      ],
+      "alternative": null,
+      "evidence": "第7欄原框在左頁橫座標508，與圖上獨立題行相合，夾在斑猫與初咬兩欄之間。保留原題疑格。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}

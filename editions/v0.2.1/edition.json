@@ -1,0 +1,17 @@
+{
+  "title": "諸說紛紛錄",
+  "series": "10.5281/zenodo.24544718",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812642",
+  "source_zip_sha256": "bcdeee0725f14be92aef81dadcbab721ceba7e242aa6866a45d2733e17b95a12",
+  "source_document_sha256": "d512088e8ddf7fc7fb019e6e9f2eea0662b6f19d1adac1fd45279a96583eeae2",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 10,
+  "pending": 0,
+  "units": 605,
+  "pages": 24,
+  "characters": 15344
+}

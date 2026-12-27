@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version and its source witness."
+type: dataset
+title: "諸說紛紛錄(京都大學 RB00003348,寫本)轉錄 / Shosetsu funpun roku: Transcription"
+version: "0.2.1"
+authors:
+  - family-names: "Chu"
+    given-names: "Chen-Yu"
+    orcid: "https://orcid.org/0009-0003-9738-6914"
+url: "https://doi.org/10.5281/zenodo.24544718"
